@@ -21349,8 +21349,8 @@
          "_cc"
       ],
       "comments": "6",
-      "rating": "42",
-      "votes": "44",
+      "rating": "43",
+      "votes": "45",
       "parent": null,
       "id": "985985356",
       "detailed_rating": {
@@ -21526,6 +21526,10 @@
             [
                "10258637",
                1772781932
+            ],
+            [
+               "4231835",
+               1795916582
             ]
          ],
          "-": [
@@ -21536,8 +21540,8 @@
          ]
       },
       "deleted": false,
-      "justified_rating": 42,
-      "justified_votes": 44
+      "justified_rating": 43,
+      "justified_votes": 45
    },
    "1577798761": {
       "title": "SCP-3965 - 燭龍",
