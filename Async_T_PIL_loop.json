@@ -158439,5 +158439,40 @@
       "deleted": false,
       "justified_rating": 2,
       "justified_votes": 2
+   },
+   "1796035145": {
+      "title": "SCP-145-VN - 杜鵑的叫喚",
+      "fullname": "scp-145-vn",
+      "created_at": "1796035145",
+      "created_by": "4474355",
+      "tags": [
+         "26年越中瘋狂大戰",
+         "keter",
+         "scp",
+         "vn",
+         "二次翻譯",
+         "動物",
+         "孩童",
+         "寄生性",
+         "恐怖",
+         "掠食性",
+         "擬態",
+         "未收容",
+         "活物",
+         "翻譯",
+         "肉體恐怖",
+         "認知危害",
+         "鳥類"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470140792",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
