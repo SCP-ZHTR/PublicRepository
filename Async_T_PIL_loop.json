@@ -158515,5 +158515,34 @@
       "deleted": false,
       "justified_rating": 0,
       "justified_votes": 0
+   },
+   "1796130578": {
+      "title": "SCP-189-VN - 影之騎士",
+      "fullname": "scp-189-vn",
+      "created_at": "1796130578",
+      "created_by": "4474355",
+      "tags": [
+         "26年越中瘋狂大戰",
+         "safe",
+         "scp",
+         "vn",
+         "二次翻譯",
+         "地點",
+         "奇幻",
+         "翻譯",
+         "表演",
+         "超維度",
+         "鬼魂"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470155369",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
