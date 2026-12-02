@@ -158584,8 +158584,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "1",
-      "votes": "1",
+      "rating": "2",
+      "votes": "2",
       "parent": null,
       "id": "1470156863",
       "detailed_rating": {
@@ -158593,11 +158593,15 @@
             [
                "6152598",
                1796182261
+            ],
+            [
+               "7840542",
+               1796230556
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 1,
-      "justified_votes": 1
+      "justified_rating": 2,
+      "justified_votes": 2
    }
 }
