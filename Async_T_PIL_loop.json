@@ -158603,5 +158603,32 @@
       "deleted": false,
       "justified_rating": 2,
       "justified_votes": 2
+   },
+   "1796263034": {
+      "title": "SCP-187-VN - 鳥擇良地而棲",
+      "fullname": "scp-187-vn",
+      "created_at": "1796263034",
+      "created_by": "4474355",
+      "tags": [
+         "26年越中瘋狂大戰",
+         "scp",
+         "vn",
+         "二次翻譯",
+         "奇蹟學",
+         "已解明",
+         "建築物",
+         "歷史性",
+         "翻譯"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470168329",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
