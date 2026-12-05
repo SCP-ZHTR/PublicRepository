@@ -158553,8 +158553,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "2",
-      "votes": "2",
+      "rating": "3",
+      "votes": "3",
       "parent": null,
       "id": "1470155369",
       "detailed_rating": {
@@ -158566,12 +158566,16 @@
             [
                "6152598",
                1796138459
+            ],
+            [
+               "4990678",
+               1796486971
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 2,
-      "justified_votes": 2
+      "justified_rating": 3,
+      "justified_votes": 3
    },
    "1796162152": {
       "title": "SCP-179-VN - 永恆的母愛",
