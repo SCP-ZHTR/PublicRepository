@@ -165022,8 +165022,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "9",
-      "votes": "9",
+      "rating": "10",
+      "votes": "10",
       "parent": null,
       "id": "1469970981",
       "detailed_rating": {
@@ -165063,12 +165063,16 @@
             [
                "4474355",
                1795818340
+            ],
+            [
+               "5370805",
+               1796604064
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 9,
-      "justified_votes": 9
+      "justified_rating": 10,
+      "justified_votes": 10
    },
    "1795082009": {
       "title": "繁中作者聯合推薦新手包",
