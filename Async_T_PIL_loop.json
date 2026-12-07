@@ -158398,8 +158398,8 @@
          "_licensebox"
       ],
       "comments": "0",
-      "rating": "1",
-      "votes": "1",
+      "rating": "2",
+      "votes": "2",
       "parent": null,
       "id": "1470096817",
       "detailed_rating": {
@@ -158407,12 +158407,16 @@
             [
                "6152598",
                1795827318
+            ],
+            [
+               "4990678",
+               1796667559
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 1,
-      "justified_votes": 1
+      "justified_rating": 2,
+      "justified_votes": 2
    },
    "1795883103": {
       "title": "SCP-129-VN - B13號房",
