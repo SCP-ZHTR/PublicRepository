@@ -165135,8 +165135,8 @@
       ],
       "hidden_tags": [],
       "comments": "2",
-      "rating": "4",
-      "votes": "4",
+      "rating": "5",
+      "votes": "5",
       "parent": null,
       "id": "1470020029",
       "detailed_rating": {
@@ -165156,12 +165156,16 @@
             [
                "4990678",
                1795881284
+            ],
+            [
+               "6048746",
+               1796754577
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 4,
-      "justified_votes": 4
+      "justified_rating": 5,
+      "justified_votes": 5
    },
    "1795276577": {
       "title": "SCP-ZH-348 - 糖貓斑斑",
