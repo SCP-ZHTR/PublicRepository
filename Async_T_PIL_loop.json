@@ -158601,8 +158601,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "3",
-      "votes": "3",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "1470155369",
       "detailed_rating": {
@@ -158618,12 +158618,16 @@
             [
                "4990678",
                1796486971
+            ],
+            [
+               "8177208",
+               1796816073
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 3,
-      "justified_votes": 3
+      "justified_rating": 4,
+      "justified_votes": 4
    },
    "1796162152": {
       "title": "SCP-179-VN - 永恆的母愛",
@@ -158645,8 +158649,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "3",
-      "votes": "3",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "1470156863",
       "detailed_rating": {
@@ -158662,12 +158666,16 @@
             [
                "4990678",
                1796311090
+            ],
+            [
+               "7655555",
+               1796816073
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 3,
-      "justified_votes": 3
+      "justified_rating": 4,
+      "justified_votes": 4
    },
    "1796263034": {
       "title": "SCP-187-VN - 鳥擇良地而棲",
