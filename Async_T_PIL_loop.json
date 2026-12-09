@@ -158497,8 +158497,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "5",
-      "votes": "5",
+      "rating": "6",
+      "votes": "6",
       "parent": null,
       "id": "1470140792",
       "detailed_rating": {
@@ -158522,12 +158522,16 @@
             [
                "4990678",
                1796810003
+            ],
+            [
+               "8177208",
+               1796815340
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 5,
-      "justified_votes": 5
+      "justified_rating": 6,
+      "justified_votes": 6
    },
    "1796117334": {
       "title": "SCP-119-VN - 毒乳",
