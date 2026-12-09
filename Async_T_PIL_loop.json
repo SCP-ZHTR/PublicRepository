@@ -158226,8 +158226,8 @@
       ],
       "hidden_tags": [],
       "comments": "2",
-      "rating": "7",
-      "votes": "7",
+      "rating": "8",
+      "votes": "8",
       "parent": null,
       "id": "1469816269",
       "detailed_rating": {
@@ -158259,12 +158259,16 @@
             [
                "5334590",
                1796698237
+            ],
+            [
+               "7655555",
+               1796809036
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 7,
-      "justified_votes": 7
+      "justified_rating": 8,
+      "justified_votes": 8
    },
    "1795246474": {
       "title": "SCP-4184-JP - 來到浮橋的人，某日漂流至此的你",
@@ -158485,8 +158489,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "3",
-      "votes": "3",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "1470140792",
       "detailed_rating": {
@@ -158502,12 +158506,16 @@
             [
                "5334590",
                1796698237
+            ],
+            [
+               "5251681",
+               1796809036
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 3,
-      "justified_votes": 3
+      "justified_rating": 4,
+      "justified_votes": 4
    },
    "1796117334": {
       "title": "SCP-119-VN - 毒乳",
