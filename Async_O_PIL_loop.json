@@ -164951,8 +164951,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "10",
-      "votes": "10",
+      "rating": "11",
+      "votes": "11",
       "parent": null,
       "id": "1469943229",
       "detailed_rating": {
@@ -164996,12 +164996,16 @@
             [
                "6709715",
                1796282323
+            ],
+            [
+               "6048746",
+               1796812541
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 10,
-      "justified_votes": 10
+      "justified_rating": 11,
+      "justified_votes": 11
    },
    "1794989898": {
       "title": "SCP-ZH-746 - 燦金無人知曉",
