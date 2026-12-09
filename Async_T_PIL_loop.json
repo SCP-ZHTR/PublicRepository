@@ -158443,8 +158443,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "2",
-      "votes": "2",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "1470109431",
       "detailed_rating": {
@@ -158456,12 +158456,20 @@
             [
                "4474355",
                1795928715
+            ],
+            [
+               "4990678",
+               1796810132
+            ],
+            [
+               "6217438",
+               1796810132
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 2,
-      "justified_votes": 2
+      "justified_rating": 4,
+      "justified_votes": 4
    },
    "1796035145": {
       "title": "SCP-145-VN - 杜鵑的叫喚",
