@@ -35269,5 +35269,22 @@
       "deleted": false,
       "justified_rating": 3,
       "justified_votes": 3
+   },
+   "1796915384": {
+      "title": "高吳士",
+      "fullname": "character:kao-wu-shih",
+      "created_at": "1796915384",
+      "created_by": "4990678",
+      "tags": [],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470258443",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
