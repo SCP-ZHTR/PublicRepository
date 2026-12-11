@@ -165292,8 +165292,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "3",
-      "votes": "3",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "1470264738",
       "detailed_rating": {
@@ -165309,11 +165309,15 @@
             [
                "6217438",
                1796999058
+            ],
+            [
+               "8177208",
+               1796999777
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 3,
-      "justified_votes": 3
+      "justified_rating": 4,
+      "justified_votes": 4
    }
 }
