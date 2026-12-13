@@ -2436,8 +2436,8 @@
          "_cc"
       ],
       "comments": "2",
-      "rating": "14",
-      "votes": "14",
+      "rating": "15",
+      "votes": "15",
       "parent": null,
       "id": "822939804",
       "detailed_rating": {
@@ -2497,12 +2497,16 @@
             [
                "9371222",
                1733027380
+            ],
+            [
+               "10642622",
+               1797182790
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 12,
-      "justified_votes": 12
+      "justified_rating": 13,
+      "justified_votes": 13
    },
    "1561569593": {
       "title": "繁中翻譯中心",
