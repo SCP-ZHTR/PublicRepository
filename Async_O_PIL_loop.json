@@ -164449,9 +164449,9 @@
          "音樂性"
       ],
       "hidden_tags": [],
-      "comments": "1",
-      "rating": "-1",
-      "votes": "7",
+      "comments": "2",
+      "rating": "-2",
+      "votes": "8",
       "parent": null,
       "id": "1469532610",
       "detailed_rating": {
@@ -164485,12 +164485,16 @@
             [
                "5370805",
                1795561426
+            ],
+            [
+               "7073060",
+               1797150958
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": -1,
-      "justified_votes": 7
+      "justified_rating": -2,
+      "justified_votes": 8
    },
    "1792853108": {
       "title": "SCP-ZH-318 - 狗螺",
