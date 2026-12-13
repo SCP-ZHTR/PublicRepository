@@ -21209,8 +21209,8 @@
          "_禁黑"
       ],
       "comments": "0",
-      "rating": "25",
-      "votes": "25",
+      "rating": "26",
+      "votes": "26",
       "parent": null,
       "id": "938849739",
       "detailed_rating": {
@@ -21314,12 +21314,16 @@
             [
                "5483179",
                1751309204
+            ],
+            [
+               "10642622",
+               1797184485
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 24,
-      "justified_votes": 24
+      "justified_rating": 25,
+      "justified_votes": 25
    },
    "1574243813": {
       "title": "SCP-ZH-301 - 馬斯列尼查",
