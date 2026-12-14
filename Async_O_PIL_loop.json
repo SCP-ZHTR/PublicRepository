@@ -163691,8 +163691,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "10",
-      "votes": "10",
+      "rating": "11",
+      "votes": "11",
       "parent": null,
       "id": "1469477339",
       "detailed_rating": {
@@ -163736,12 +163736,16 @@
             [
                "5970137",
                1791965225
+            ],
+            [
+               "5334590",
+               1797231619
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 10,
-      "justified_votes": 10
+      "justified_rating": 11,
+      "justified_votes": 11
    },
    "1791648012": {
       "title": "SCP-ZH-721 - 根本不需要朋友，去死吧。",
