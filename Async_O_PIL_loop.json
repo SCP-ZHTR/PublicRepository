@@ -68350,8 +68350,8 @@
       ],
       "hidden_tags": [],
       "comments": "4",
-      "rating": "10",
-      "votes": "10",
+      "rating": "11",
+      "votes": "11",
       "parent": null,
       "id": "1308491243",
       "detailed_rating": {
@@ -68395,12 +68395,16 @@
             [
                "DELETED",
                "[UNKNOWN]"
+            ],
+            [
+               "10642622",
+               1797252290
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 9,
-      "justified_votes": 9
+      "justified_rating": 10,
+      "justified_votes": 10
    },
    "1617800428": {
       "title": "私案：就地正法",
