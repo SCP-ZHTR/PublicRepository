@@ -164872,8 +164872,8 @@
       ],
       "hidden_tags": [],
       "comments": "3",
-      "rating": "6",
-      "votes": "6",
+      "rating": "7",
+      "votes": "7",
       "parent": null,
       "id": "1469921897",
       "detailed_rating": {
@@ -164901,12 +164901,16 @@
             [
                "9523789",
                1795332267
+            ],
+            [
+               "5334590",
+               1797231489
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 6,
-      "justified_votes": 6
+      "justified_rating": 7,
+      "justified_votes": 7
    },
    "1794831643": {
       "title": "無餘依冷池",
