@@ -158833,5 +158833,34 @@
       "deleted": false,
       "justified_rating": 2,
       "justified_votes": 2
+   },
+   "1797251055": {
+      "title": "SCP-ES-388 - 撕裂者",
+      "fullname": "scp-es-388",
+      "created_at": "1797251055",
+      "created_by": "4357011",
+      "tags": [
+         "#es_300",
+         "es",
+         "keter",
+         "scp",
+         "交換",
+         "人形",
+         "儀式性",
+         "智能",
+         "生物性",
+         "翻譯",
+         "變形"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470317037",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
