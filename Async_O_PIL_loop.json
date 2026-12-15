@@ -68830,8 +68830,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "9",
-      "votes": "9",
+      "rating": "10",
+      "votes": "10",
       "parent": null,
       "id": "1308599498",
       "detailed_rating": {
@@ -68871,12 +68871,16 @@
             [
                "6788064",
                1618329600
+            ],
+            [
+               "10642622",
+               1797328693
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 9,
-      "justified_votes": 9
+      "justified_rating": 10,
+      "justified_votes": 10
    },
    "1618375914": {
       "title": "閒暇之餘",
