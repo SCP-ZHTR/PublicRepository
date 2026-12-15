@@ -158873,5 +158873,32 @@
       "deleted": false,
       "justified_rating": 0,
       "justified_votes": 0
+   },
+   "1797322131": {
+      "title": "SCP-4585 - 就只是個漢堡",
+      "fullname": "scp-4585",
+      "created_at": "1797322131",
+      "created_by": "6381244",
+      "tags": [
+         "en",
+         "safe",
+         "scp",
+         "不可移動",
+         "智能",
+         "翻譯",
+         "食物"
+      ],
+      "hidden_tags": [
+         "_licensebox"
+      ],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470326133",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
