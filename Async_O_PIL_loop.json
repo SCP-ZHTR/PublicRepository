@@ -165399,5 +165399,35 @@
       "deleted": false,
       "justified_rating": 0,
       "justified_votes": 0
+   },
+   "1797412693": {
+      "title": "《第II版誤傳部新進人員測驗》",
+      "fullname": "scp-zh-513",
+      "created_at": "1797412693",
+      "created_by": "5325850",
+      "tags": [
+         "ad博士",
+         "meta",
+         "scp",
+         "site-zh-12",
+         "原創",
+         "基金會製造",
+         "敵意",
+         "概念",
+         "洪與虹博士",
+         "知識",
+         "誤傳部",
+         "資訊危害"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470339412",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
