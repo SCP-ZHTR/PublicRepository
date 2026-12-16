@@ -101955,8 +101955,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "12",
-      "votes": "12",
+      "rating": "13",
+      "votes": "13",
       "parent": null,
       "id": "1420456449",
       "detailed_rating": {
@@ -102008,12 +102008,16 @@
             [
                "5653267",
                1717648911
+            ],
+            [
+               "10642622",
+               1797397153
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 11,
-      "justified_votes": 11
+      "justified_rating": 12,
+      "justified_votes": 12
    },
    "1659521252": {
       "title": "他們曾經非人，一如往常，未必如此",
