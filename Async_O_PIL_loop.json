@@ -62483,8 +62483,8 @@
       ],
       "hidden_tags": [],
       "comments": "2",
-      "rating": "9",
-      "votes": "9",
+      "rating": "10",
+      "votes": "10",
       "parent": null,
       "id": "1306757408",
       "detailed_rating": {
@@ -62524,12 +62524,16 @@
             [
                "6788064",
                1617120000
+            ],
+            [
+               "10642622",
+               1797439742
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 9,
-      "justified_votes": 9
+      "justified_rating": 10,
+      "justified_votes": 10
    },
    "1612625594": {
       "title": "SCP-ZH-079 - 目標，親王，擊發",
