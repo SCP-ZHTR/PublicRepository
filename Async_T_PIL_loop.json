@@ -128508,8 +128508,8 @@
          "_licensebox"
       ],
       "comments": "0",
-      "rating": "4",
-      "votes": "4",
+      "rating": "5",
+      "votes": "5",
       "parent": null,
       "id": "1449851340",
       "detailed_rating": {
@@ -128529,12 +128529,16 @@
             [
                "8854072",
                1700045672
+            ],
+            [
+               "10350928",
+               1797512926
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 4,
-      "justified_votes": 4
+      "justified_rating": 5,
+      "justified_votes": 5
    },
    "1693901556": {
       "title": "SCP-870 - 莫須有怪",
