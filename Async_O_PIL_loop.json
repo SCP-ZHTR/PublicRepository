@@ -165523,5 +165523,26 @@
       "deleted": false,
       "justified_rating": 4,
       "justified_votes": 4
+   },
+   "1797761709": {
+      "title": "《論電波、金唱片、軸對稱生物》",
+      "fullname": "denpa-recode-and-human",
+      "created_at": "1797761709",
+      "created_by": "5325850",
+      "tags": [
+         "wanderers",
+         "原創",
+         "故事"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": "scp-zh-696",
+      "id": "1470370289",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
