@@ -22817,5 +22817,22 @@
       "deleted": true,
       "justified_rating": 0,
       "justified_votes": 0
+   },
+   "1797761709": {
+      "title": "《論電波、金唱片、軸對稱生物》",
+      "fullname": "wanderers:denpa-recode-and-human",
+      "created_at": "1797761709",
+      "created_by": "5325850",
+      "tags": [],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": null,
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
