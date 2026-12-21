@@ -158970,5 +158970,38 @@
       "deleted": false,
       "justified_rating": 0,
       "justified_votes": 0
+   },
+   "1797863451": {
+      "title": "SCP-9426 - 重複恐懼症：重複恐懼症：重複恐懼症",
+      "fullname": "scp-9426",
+      "created_at": "1797863451",
+      "created_by": "6217438",
+      "tags": [
+         "en",
+         "political",
+         "scp",
+         "thaumiel",
+         "人形",
+         "地下",
+         "地點",
+         "基金會人員",
+         "恐懼症驚選集",
+         "悲戚",
+         "智能",
+         "歷史性",
+         "活物",
+         "空間影響",
+         "翻譯"
+      ],
+      "hidden_tags": [],
+      "comments": "2",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470380447",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
