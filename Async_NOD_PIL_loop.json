@@ -35409,8 +35409,8 @@
       ],
       "hidden_tags": [],
       "comments": "2",
-      "rating": "5",
-      "votes": "5",
+      "rating": "6",
+      "votes": "6",
       "parent": null,
       "id": "1470362208",
       "detailed_rating": {
@@ -35434,12 +35434,16 @@
             [
                "5325850",
                1797691380
+            ],
+            [
+               "9832594",
+               1797850882
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 5,
-      "justified_votes": 5
+      "justified_rating": 6,
+      "justified_votes": 6
    },
    "1797753615": {
       "title": "萌的工作台",
