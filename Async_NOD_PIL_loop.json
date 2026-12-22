@@ -35480,13 +35480,32 @@
          "_cc"
       ],
       "comments": "0",
-      "rating": "0",
-      "votes": "0",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "801825275",
-      "detailed_rating": {},
+      "detailed_rating": {
+         "+": [
+            [
+               "6516148",
+               1797952044
+            ],
+            [
+               "4213515",
+               1797952044
+            ],
+            [
+               "4990678",
+               1797952044
+            ],
+            [
+               "5013754",
+               1797952044
+            ]
+         ]
+      },
       "deleted": false,
-      "justified_rating": 0,
-      "justified_votes": 0
+      "justified_rating": 3,
+      "justified_votes": 3
    }
 }

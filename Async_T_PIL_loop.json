@@ -10562,7 +10562,7 @@
             ]
          ]
       },
-      "deleted": false,
+      "deleted": true,
       "justified_rating": 3,
       "justified_votes": 3
    },
@@ -54547,7 +54547,7 @@
       "comments": "0",
       "rating": "6",
       "votes": "6",
-      "parent": "grupos-de-interes-hispanoparlantes",
+      "parent": "deleted:grupos-de-interes-hispanoparlantes",
       "id": "1306128860",
       "detailed_rating": {
          "+": [
@@ -159030,5 +159030,27 @@
       "deleted": false,
       "justified_rating": 2,
       "justified_votes": 2
+   },
+   "1797951898": {
+      "title": "西班牙文分部關注組織",
+      "fullname": "grupos-de-interes-hispanoparlantes",
+      "created_at": "1797951898",
+      "created_by": "6217438",
+      "tags": [
+         "es",
+         "二次翻譯",
+         "指導",
+         "翻譯"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470384218",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
