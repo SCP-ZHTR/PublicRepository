@@ -35463,5 +35463,30 @@
       "deleted": false,
       "justified_rating": 0,
       "justified_votes": 0
+   },
+   "1559056221": {
+      "title": "西班牙分部關注組織",
+      "fullname": "deleted:grupos-de-interes-hispanoparlantes",
+      "created_at": "1559056221",
+      "created_by": "3979351",
+      "tags": [
+         "es",
+         "二次翻譯",
+         "待更新",
+         "指導",
+         "翻譯"
+      ],
+      "hidden_tags": [
+         "_cc"
+      ],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "801825275",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
