@@ -19637,8 +19637,8 @@
          "_info"
       ],
       "comments": "0",
-      "rating": "25",
-      "votes": "25",
+      "rating": "26",
+      "votes": "26",
       "parent": null,
       "id": "924617948",
       "detailed_rating": {
@@ -19742,12 +19742,16 @@
             [
                "6709715",
                1794472337
+            ],
+            [
+               "10642622",
+               1797926220
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 25,
-      "justified_votes": 25
+      "justified_rating": 26,
+      "justified_votes": 26
    },
    "1572304346": {
       "title": "SCP-ZH-100 - 布楊島",
@@ -162718,8 +162722,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "7",
-      "votes": "7",
+      "rating": "8",
+      "votes": "8",
       "parent": null,
       "id": "1469265119",
       "detailed_rating": {
@@ -162751,12 +162755,16 @@
             [
                "8854072",
                1788368281
+            ],
+            [
+               "4264056",
+               1797926220
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 7,
-      "justified_votes": 7
+      "justified_rating": 8,
+      "justified_votes": 8
    },
    "1788364806": {
       "title": "SCP-ZH-703 - 第伍柒籤：汝意還同我意同",
