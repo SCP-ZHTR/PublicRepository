@@ -154198,8 +154198,6 @@
       "created_at": "1764582342",
       "created_by": "7605593",
       "tags": [
-         "aleph-series",
-         "anafabula",
          "en",
          "scp",
          "thaumiel",
@@ -154210,7 +154208,9 @@
          "機密分級",
          "神經性",
          "翻譯",
-         "醫學性"
+         "逆敘事",
+         "醫學性",
+         "阿列夫系列"
       ],
       "hidden_tags": [],
       "comments": "1",
@@ -156283,13 +156283,13 @@
       "created_by": "6217438",
       "tags": [
          "en",
-         "pig",
          "scp",
          "sportscon2026",
          "媒體",
          "機密分級",
          "系列0",
          "翻譯",
+         "豬類",
          "通訊"
       ],
       "hidden_tags": [],
