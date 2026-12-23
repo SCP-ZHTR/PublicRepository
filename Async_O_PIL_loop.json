@@ -165548,8 +165548,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "4",
-      "votes": "4",
+      "rating": "5",
+      "votes": "5",
       "parent": "scp-zh-696",
       "id": "1470370289",
       "detailed_rating": {
@@ -165569,11 +165569,15 @@
             [
                "8404617",
                1797828864
+            ],
+            [
+               "5334590",
+               1797994959
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 4,
-      "justified_votes": 4
+      "justified_rating": 5,
+      "justified_votes": 5
    }
 }
