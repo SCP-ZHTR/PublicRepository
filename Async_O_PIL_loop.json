@@ -165508,8 +165508,8 @@
       ],
       "hidden_tags": [],
       "comments": "2",
-      "rating": "4",
-      "votes": "4",
+      "rating": "5",
+      "votes": "5",
       "parent": null,
       "id": "1470359778",
       "detailed_rating": {
@@ -165529,12 +165529,16 @@
             [
                "5338547",
                1797662402
+            ],
+            [
+               "5334590",
+               1798010030
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 4,
-      "justified_votes": 4
+      "justified_rating": 5,
+      "justified_votes": 5
    },
    "1797761709": {
       "title": "《論電波、金唱片、軸對稱生物》",
