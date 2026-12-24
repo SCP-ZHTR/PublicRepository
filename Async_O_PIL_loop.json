@@ -257,7 +257,9 @@
          "原創",
          "指導"
       ],
-      "hidden_tags": [],
+      "hidden_tags": [
+         "_禁黑"
+      ],
       "comments": "22",
       "rating": "3",
       "votes": "3",
@@ -165552,8 +165554,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "5",
-      "votes": "5",
+      "rating": "6",
+      "votes": "6",
       "parent": "scp-zh-696",
       "id": "1470370289",
       "detailed_rating": {
@@ -165577,11 +165579,37 @@
             [
                "5334590",
                1797994959
+            ],
+            [
+               "10648141",
+               1798102095
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 5,
-      "justified_votes": 5
+      "justified_rating": 6,
+      "justified_votes": 6
+   },
+   "1798048842": {
+      "title": "國際交流",
+      "fullname": "winter-ace-2027",
+      "created_at": "1798048842",
+      "created_by": "4990678",
+      "tags": [
+         "2027冬季競賽",
+         "中心",
+         "原創",
+         "競賽"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470388938",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }

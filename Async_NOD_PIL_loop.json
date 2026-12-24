@@ -35507,5 +35507,30 @@
       "deleted": false,
       "justified_rating": 3,
       "justified_votes": 3
+   },
+   "1558869823": {
+      "title": "泰國分部關注組織",
+      "fullname": "deleted:groups-of-interest-th",
+      "created_at": "1558869823",
+      "created_by": "3979351",
+      "tags": [
+         "th",
+         "中心",
+         "二次翻譯",
+         "指導",
+         "翻譯"
+      ],
+      "hidden_tags": [
+         "_cc"
+      ],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "801801738",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
