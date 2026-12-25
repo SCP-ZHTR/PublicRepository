@@ -35011,7 +35011,7 @@
    },
    "1794211644": {
       "title": "Ncrfd Stats",
-      "fullname": "component:ncrfd-stats",
+      "fullname": "fragment:ncrfd-stats",
       "created_at": "1794211644",
       "created_by": "4239775",
       "tags": [
