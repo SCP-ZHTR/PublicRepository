@@ -141193,8 +141193,8 @@
          "_禁黑"
       ],
       "comments": "2",
-      "rating": "25",
-      "votes": "27",
+      "rating": "26",
+      "votes": "28",
       "parent": null,
       "id": "1456084738",
       "detailed_rating": {
@@ -141302,6 +141302,10 @@
             [
                "10165543",
                1772206740
+            ],
+            [
+               "9523789",
+               1798212517
             ]
          ],
          "-": [
@@ -141312,8 +141316,8 @@
          ]
       },
       "deleted": false,
-      "justified_rating": 25,
-      "justified_votes": 27
+      "justified_rating": 26,
+      "justified_votes": 28
    },
    "1722862654": {
       "title": "MTF-天紀-17「金融封鎖」隊徽",
@@ -152697,8 +152701,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "25",
-      "votes": "25",
+      "rating": "26",
+      "votes": "26",
       "parent": null,
       "id": "1460343623",
       "detailed_rating": {
@@ -152802,12 +152806,16 @@
             [
                "9771249",
                1759674497
+            ],
+            [
+               "9523789",
+               1798212517
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 25,
-      "justified_votes": 25
+      "justified_rating": 26,
+      "justified_votes": 26
    },
    "1757260962": {
       "title": "SCP-ZH-935 - 起始：登堂入室",
