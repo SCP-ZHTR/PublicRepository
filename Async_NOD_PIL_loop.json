@@ -34990,7 +34990,7 @@
    },
    "1794211600": {
       "title": "Ncrfd Quote",
-      "fullname": "component:ncrfd-quote",
+      "fullname": "fragment:ncrfd-quote",
       "created_at": "1794211600",
       "created_by": "4239775",
       "tags": [
@@ -35002,7 +35002,7 @@
       "comments": "0",
       "rating": "0",
       "votes": "0",
-      "parent": null,
+      "parent": "ncrfd",
       "id": "1469803501",
       "detailed_rating": {},
       "deleted": false,
