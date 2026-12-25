@@ -35032,7 +35032,7 @@
    },
    "1794211680": {
       "title": "Ncrfd Rel",
-      "fullname": "component:ncrfd-rel",
+      "fullname": "fragment:ncrfd-rel",
       "created_at": "1794211680",
       "created_by": "4239775",
       "tags": [
@@ -35044,7 +35044,7 @@
       "comments": "0",
       "rating": "0",
       "votes": "0",
-      "parent": null,
+      "parent": "ncrfd",
       "id": "1469803503",
       "detailed_rating": {},
       "deleted": false,
