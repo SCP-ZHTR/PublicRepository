@@ -22,8 +22,8 @@
          "_licensebox"
       ],
       "comments": "2",
-      "rating": "15",
-      "votes": "17",
+      "rating": "16",
+      "votes": "18",
       "parent": null,
       "id": "638681548",
       "detailed_rating": {
@@ -91,6 +91,10 @@
             [
                "9708686",
                1759417552
+            ],
+            [
+               "10648141",
+               1798168857
             ]
          ],
          "-": [
@@ -101,8 +105,8 @@
          ]
       },
       "deleted": false,
-      "justified_rating": 16,
-      "justified_votes": 16
+      "justified_rating": 17,
+      "justified_votes": 17
    },
    "1552559904": {
       "title": "SCP-005 - 解構鑰匙",
