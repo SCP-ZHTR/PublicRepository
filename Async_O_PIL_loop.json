@@ -142170,8 +142170,8 @@
       ],
       "hidden_tags": [],
       "comments": "2",
-      "rating": "24",
-      "votes": "24",
+      "rating": "25",
+      "votes": "25",
       "parent": null,
       "id": "1456371039",
       "detailed_rating": {
@@ -142271,12 +142271,16 @@
             [
                "6381244",
                1753440266
+            ],
+            [
+               "9523789",
+               1798365953
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 24,
-      "justified_votes": 24
+      "justified_rating": 25,
+      "justified_votes": 25
    },
    "1723917039": {
       "title": "SCP-ZH-068 - 霧中泡影",
@@ -154159,7 +154163,7 @@
          "植物",
          "毒性",
          "生物性",
-         "空間異常",
+         "空間影響",
          "超維度"
       ],
       "hidden_tags": [],
@@ -165570,8 +165574,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "6",
-      "votes": "6",
+      "rating": "7",
+      "votes": "7",
       "parent": "scp-zh-696",
       "id": "1470370289",
       "detailed_rating": {
@@ -165599,12 +165603,16 @@
             [
                "10648141",
                1798102095
+            ],
+            [
+               "6217438",
+               1798365953
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 6,
-      "justified_votes": 6
+      "justified_rating": 7,
+      "justified_votes": 7
    },
    "1798048842": {
       "title": "國際交流",

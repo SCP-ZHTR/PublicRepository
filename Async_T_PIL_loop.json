@@ -159171,16 +159171,25 @@
          "心宿二協會",
          "翻譯"
       ],
-      "hidden_tags": [],
+      "hidden_tags": [
+         "_禁黑"
+      ],
       "comments": "0",
-      "rating": "0",
-      "votes": "0",
+      "rating": "1",
+      "votes": "1",
       "parent": null,
       "id": "1470390220",
-      "detailed_rating": {},
+      "detailed_rating": {
+         "+": [
+            [
+               "4990678",
+               1798365955
+            ]
+         ]
+      },
       "deleted": false,
-      "justified_rating": 0,
-      "justified_votes": 0
+      "justified_rating": 1,
+      "justified_votes": 1
    },
    "1798149991": {
       "title": "SCP-9178 - 競馬娘：鑿鋼少女",
@@ -159208,6 +159217,52 @@
       "votes": "0",
       "parent": null,
       "id": "1470392811",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
+   },
+   "1798245162": {
+      "title": "軟插頭中心頁",
+      "fullname": "plugsoft-hub",
+      "created_at": "1798245162",
+      "created_by": "6217438",
+      "tags": [
+         "ko",
+         "中心",
+         "二次翻譯",
+         "合著",
+         "翻譯",
+         "軟插頭"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470396867",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
+   },
+   "1798266090": {
+      "title": "葡萄牙文分部關注組織",
+      "fullname": "grupos-de-interesse",
+      "created_at": "1798266090",
+      "created_by": "6217438",
+      "tags": [
+         "pt",
+         "二次翻譯",
+         "指導",
+         "翻譯"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470397913",
       "detailed_rating": {},
       "deleted": false,
       "justified_rating": 0,
