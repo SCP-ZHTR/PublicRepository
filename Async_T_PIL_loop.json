@@ -159255,8 +159255,8 @@
       ],
       "hidden_tags": [],
       "comments": "1",
-      "rating": "1",
-      "votes": "1",
+      "rating": "2",
+      "votes": "2",
       "parent": null,
       "id": "1470392811",
       "detailed_rating": {
@@ -159264,12 +159264,16 @@
             [
                "10648141",
                1798460681
+            ],
+            [
+               "4474355",
+               1798483084
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 1,
-      "justified_votes": 1
+      "justified_rating": 2,
+      "justified_votes": 2
    },
    "1798245162": {
       "title": "軟插頭中心頁",
