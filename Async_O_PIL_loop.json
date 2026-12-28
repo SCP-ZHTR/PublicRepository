@@ -165677,5 +165677,26 @@
       "deleted": false,
       "justified_rating": 2,
       "justified_votes": 2
+   },
+   "1798444712": {
+      "title": "藝術紀錄：虛擬直播主一富士ばくぅ",
+      "fullname": "art-for-6777",
+      "created_at": "1798444712",
+      "created_by": "5325850",
+      "tags": [
+         "原創",
+         "藝術作品",
+         "賽璐珞"
+      ],
+      "hidden_tags": [],
+      "comments": "0",
+      "rating": "0",
+      "votes": "0",
+      "parent": null,
+      "id": "1470410890",
+      "detailed_rating": {},
+      "deleted": false,
+      "justified_rating": 0,
+      "justified_votes": 0
    }
 }
