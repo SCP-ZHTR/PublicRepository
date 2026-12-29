@@ -163176,8 +163176,8 @@
          "_禁黑"
       ],
       "comments": "2",
-      "rating": "8",
-      "votes": "8",
+      "rating": "9",
+      "votes": "9",
       "parent": null,
       "id": "1469284030",
       "detailed_rating": {
@@ -163213,12 +163213,16 @@
             [
                "6152598",
                1791735006
+            ],
+            [
+               "7504530",
+               1798540483
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 8,
-      "justified_votes": 8
+      "justified_rating": 9,
+      "justified_votes": 9
    },
    "1788854403": {
       "title": "SCP-ZH-932 - 第壹佰籤：欲就東兮欲就西",
