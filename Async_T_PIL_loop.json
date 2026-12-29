@@ -43983,8 +43983,8 @@
          "_cc"
       ],
       "comments": "2",
-      "rating": "4",
-      "votes": "4",
+      "rating": "5",
+      "votes": "5",
       "parent": null,
       "id": "1260738486",
       "detailed_rating": {
@@ -44004,12 +44004,16 @@
             [
                "8543386",
                1707468358
+            ],
+            [
+               "10657935",
+               1798550776
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 4,
-      "justified_votes": 4
+      "justified_rating": 5,
+      "justified_votes": 5
    },
    "1596982830": {
       "title": "SCP-2642 - 「大象的半張臉」",
