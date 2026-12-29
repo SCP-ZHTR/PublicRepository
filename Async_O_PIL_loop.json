@@ -12710,8 +12710,8 @@
          "_info"
       ],
       "comments": "0",
-      "rating": "24",
-      "votes": "24",
+      "rating": "25",
+      "votes": "25",
       "parent": null,
       "id": "846726952",
       "detailed_rating": {
@@ -12811,12 +12811,16 @@
             [
                "9075244",
                1724327960
+            ],
+            [
+               "10642622",
+               1798519007
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 23,
-      "justified_votes": 23
+      "justified_rating": 24,
+      "justified_votes": 24
    },
    "1563705797": {
       "title": "SCP-ZH-080 - 痘痘龍",
