@@ -165739,8 +165739,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "3",
-      "votes": "3",
+      "rating": "4",
+      "votes": "4",
       "parent": null,
       "id": "1470431226",
       "detailed_rating": {
@@ -165756,12 +165756,16 @@
             [
                "5334590",
                1798738496
+            ],
+            [
+               "5251681",
+               1798768513
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 3,
-      "justified_votes": 3
+      "justified_rating": 4,
+      "justified_votes": 4
    },
    "1798736401": {
       "title": "3D摺紙動畫 - 越文分部標誌",
