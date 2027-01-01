@@ -36120,8 +36120,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "9",
-      "votes": "9",
+      "rating": "10",
+      "votes": "10",
       "parent": null,
       "id": "1035140851",
       "detailed_rating": {
@@ -36161,12 +36161,16 @@
             [
                "6647056",
                1743246626
+            ],
+            [
+               "10648141",
+               1798793236
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 9,
-      "justified_votes": 9
+      "justified_rating": 10,
+      "justified_votes": 10
    },
    "1588579198": {
       "title": "SCP-939 - 引渡他聲",
