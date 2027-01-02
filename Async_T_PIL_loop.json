@@ -157949,8 +157949,8 @@
       ],
       "hidden_tags": [],
       "comments": "0",
-      "rating": "1",
-      "votes": "1",
+      "rating": "2",
+      "votes": "2",
       "parent": null,
       "id": "1469440473",
       "detailed_rating": {
@@ -157958,12 +157958,16 @@
             [
                "7064164",
                1792832374
+            ],
+            [
+               "5544112",
+               1798899897
             ]
          ]
       },
       "deleted": false,
-      "justified_rating": 1,
-      "justified_votes": 1
+      "justified_rating": 2,
+      "justified_votes": 2
    },
    "1791096890": {
       "title": "SCP-L521 - 屍體攪拌機",
